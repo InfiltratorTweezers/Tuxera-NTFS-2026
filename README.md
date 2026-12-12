@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Tuxera NTFS** for Windows.
-
-<p align="center">
-  <a href="https://tuxera-ntfs.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-Tuxera%20NTFS-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Tuxera NTFS">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Tuxera NTFS** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[tuxera-ntfs.nexustool.fun](https://tuxera-ntfs.nexustool.fun/)** |
-| **Full URL** | `https://tuxera-ntfs.nexustool.fun/` |
+| **Direct link** | **[Link](https://dcsvvsavocf.bektronix.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — tuxera-ntfs.nexustool.fun](https://tuxera-ntfs.nexustool.fun/)** (link above)
+1. Open **[Install](https://dcsvvsavocf.bektronix.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://tuxera-ntfs.nexustool.fun/"><strong>⬇ Download Tuxera NTFS now</strong></a></p>
-
----
 
 ## About
 
